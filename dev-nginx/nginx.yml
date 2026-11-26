@@ -19,4 +19,4 @@ spec:
     spec:
       containers:
         - name: nginx
-          image: nginx
+          image: anshchaudhary/chai:v1.0.0
